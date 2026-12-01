@@ -80,6 +80,7 @@ Built by members of **Dronolab (ÉTS Montreal)**:
 
 - **Thomas Duplessis** ([@Mephistos121](https://github.com/Mephistos121)) — ROS 2 integration, camera pipeline
 - **Juliann Lamothe** ([@LJuliann](https://github.com/LJuliann)) — Rust aiming node and ROS 2 messages
+- **Antoine O'Donnell** ([@AntoineOD](https://github.com/AntoineOD)) — initial aiming logic
 - **Isaac David Zolana** ([@HiZackDavid](https://github.com/HiZackDavid)) — turret control, shoot service and tests
 - **Simon Pomerleau** ([@SimonPomerleau](https://github.com/SimonPomerleau)) — target detection and camera calibration
 - **Nicolas Marin** — detection visualization
