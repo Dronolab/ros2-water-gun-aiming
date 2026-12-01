@@ -78,11 +78,14 @@ ros2 run drone_image_detection yolo_detector --ros-args -p mode:=prod
 
 Built by members of **Dronolab (ÉTS Montreal)**:
 
-- **Thomas Duplessis** ([@Mephistos121](https://github.com/Mephistos121)) — ROS 2 integration, camera pipeline, `AimSolution` wiring
-- **Juliann Lamothe** ([@LJuliann](https://github.com/LJuliann)) — `water_gun_zeroing` Rust/`rclrs` port and `drone_interfaces` messages
-- **Isaac David Zolana** ([@HiZackDavid](https://github.com/HiZackDavid)) — `water_gun_controller_node` serial aiming/shoot service and unit tests
-- **Simon Pomerleau** ([@SimonPomerleau](https://github.com/SimonPomerleau)) — YOLO target detection node, SIYI A8 calibration, and unit-vector projection
-- **Nicolas Marin** — dev-mode detection visualization
+- **Thomas Duplessis** ([@Mephistos121](https://github.com/Mephistos121)) — ROS 2 integration, camera pipeline
+- **Juliann Lamothe** ([@LJuliann](https://github.com/LJuliann)) — Rust aiming node and ROS 2 messages
+- **Antoine O'Donnell** ([@AntoineOD](https://github.com/AntoineOD)) — initial aiming logic
+- **Isaac David Zolana** ([@HiZackDavid](https://github.com/HiZackDavid)) — turret control, shoot service and tests
+- **Simon Pomerleau** ([@SimonPomerleau](https://github.com/SimonPomerleau)) — target detection and camera calibration
+- **Léo Desbiens** ([@HexDoomSlayer](https://github.com/HexDoomSlayer)) — LiDAR distance calculation
+- **Nicolas Marin** — detection visualization
+- **Loïck** — water gun
 
 ## License
 
