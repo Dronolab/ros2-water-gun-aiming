@@ -1,6 +1,6 @@
 # ros2-water-gun-aiming
 
-Target detection, ballistic aiming, and serial turret control for Dronolab's autonomous UAV water-gun payload (ÉTS Montreal, built for the AEAC competition).
+Target detection, ballistic aiming and serial turret control for Dronolab's autonomous UAV water-gun payload (ÉTS Montreal, built for the AEAC competition).
 
 This repo is a standalone extract of the vision and aiming packages from our main ROS 2 autonomy stack.
 
