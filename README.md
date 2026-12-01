@@ -83,7 +83,7 @@ Built by members of **Dronolab (ÉTS Montreal)**:
 - **Antoine O'Donnell** ([@AntoineOD](https://github.com/AntoineOD)) — initial aiming logic
 - **Isaac David Zolana** ([@HiZackDavid](https://github.com/HiZackDavid)) — turret control, shoot service and tests
 - **Simon Pomerleau** ([@SimonPomerleau](https://github.com/SimonPomerleau)) — target detection and camera calibration
-- **HexDoomSlayer** ([@HexDoomSlayer](https://github.com/HexDoomSlayer)) — LiDAR distance calculation
+- **Léo Desbiens** ([@HexDoomSlayer](https://github.com/HexDoomSlayer)) — LiDAR distance calculation
 - **Nicolas Marin** — detection visualization
 - **Loïck** — water gun
 
